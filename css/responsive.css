@@ -1,0 +1,22 @@
+@media (min-width:360px) and (max-width: 400px) {
+    body {
+        overflow-x: hidden;
+    }
+    .header{
+        overflow: hidden;
+    }
+    .marquee-container {
+        width: 100%;
+        height: 5vh;
+    }
+    .navbar{
+        position:fixed;
+    }
+    .header .heading h1{
+        margin: 25px 0 25px 0;
+    }
+    .header .heading .para{
+        display: none;
+    }
+}
+    
